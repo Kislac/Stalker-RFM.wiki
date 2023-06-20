@@ -30,6 +30,8 @@
 > 1. ConfirmNewValidEchoCounter
 > 1. Save
 1. DHT???
+
+
 Used stuff:
 ![image](https://github.com/Kislac/Stalker-RFM/assets/34631881/2547adb1-9bf0-4579-95d3-dff94a238f54)
 
